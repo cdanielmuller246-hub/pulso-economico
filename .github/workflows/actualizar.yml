@@ -1,0 +1,34 @@
+name: Actualizar Indicadores Económicos
+
+on:
+  schedule:
+    - cron: '0 12 * * *' # Todos los días a las 12:00 UTC (09:00 ART)
+  workflow_dispatch:      # Permite ejecutarlo a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Ejecutar script de FRED
+        env:
+          FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
+        run: python actualizar_datos.py
+
+      - name: Guardar cambios en el repositorio
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add datos.json
+          git commit -m "Actualización diaria de datos" || exit 0
+          git push
