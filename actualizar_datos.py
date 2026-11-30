@@ -1,18 +1,31 @@
 import os
 import json
 import urllib.request
+import urllib.error
 from datetime import datetime, timezone
 
 API_KEY = os.environ.get("FRED_API_KEY", "").strip()
 
 def obtener_serie(series_id, limit=15):
+    if not API_KEY:
+        raise ValueError("ERROR: La variable FRED_API_KEY está vacía en los Secrets de GitHub.")
+
     host = "https://stlouisfed.org"
     path = "/fred/series/observations"
     params = f"?series_id={series_id}&api_key={API_KEY}&file_type=json&sort_order=desc&limit={limit}"
     url = host + path + params
-    req = urllib.request.urlopen(url)
-    data = json.loads(req.read().decode("utf-8"))
-    return [obs for obs in data.get("observations") if obs.get("value") != "."]
+
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+    try:
+        with urllib.request.urlopen(req) as resp:
+            contenido = resp.read().decode("utf-8")
+            if not contenido.strip():
+                raise ValueError(f"FRED devolvió una respuesta vacía para {series_id}")
+            data = json.loads(contenido)
+            return [obs for obs in data.get("observations") if obs.get("value") != "."]
+    except urllib.error.HTTPError as e:
+        detalle = e.read().decode("utf-8", errors="ignore")
+        raise RuntimeError(f"Error HTTP {e.code} de FRED: {detalle}")
 
 def main():
     # 1. Tasa de la Fed
