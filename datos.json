@@ -1,0 +1,30 @@
+{
+  "actualizado": "2026-11-30 04:03 UTC",
+  "indicadores": [
+    {
+      "nombre": "Tasa Fed (EE.UU.)",
+      "valor": "4.0%",
+      "detalle": "Dato al 2026-11-29"
+    },
+    {
+      "nombre": "Inflación EE.UU. (IPC)",
+      "valor": "4.08%",
+      "detalle": "Interanual (2026-10-01)"
+    },
+    {
+      "nombre": "S&P 500",
+      "valor": "7,183",
+      "detalle": "Var. diaria: -0.25%"
+    },
+    {
+      "nombre": "Petróleo WTI",
+      "valor": "US$ 82.24",
+      "detalle": "Barril (2026-11-24)"
+    },
+    {
+      "nombre": "Soja Global",
+      "valor": "US$ 481.72",
+      "detalle": "Tonelada (2026-09-01)"
+    }
+  ]
+}
