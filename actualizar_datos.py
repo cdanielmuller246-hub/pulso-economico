@@ -3,10 +3,13 @@ import json
 import urllib.request
 from datetime import datetime, timezone
 
-API_KEY = os.environ.get("FRED_API_KEY")
+API_KEY = os.environ.get("FRED_API_KEY", "").strip()
 
 def obtener_serie(series_id, limit=15):
-    url = f"https://stlouisfed.org{series_id}&api_key={API_KEY}&file_type=json&sort_order=desc&limit={limit}"
+    host = "https://stlouisfed.org"
+    path = "/fred/series/observations"
+    params = f"?series_id={series_id}&api_key={API_KEY}&file_type=json&sort_order=desc&limit={limit}"
+    url = host + path + params
     req = urllib.request.urlopen(url)
     data = json.loads(req.read().decode("utf-8"))
     return [obs for obs in data.get("observations") if obs.get("value") != "."]
