@@ -17,7 +17,7 @@ def obtener_serie(series_id, limit=15):
 
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     try:
-        with urllib.request.urlopen(req) as resp:
+        with urllib.request.urlopen(req, timeout=15) as resp:
             contenido = resp.read().decode("utf-8")
             if not contenido.strip():
                 raise ValueError(f"FRED devolvió una respuesta vacía para {series_id}")
