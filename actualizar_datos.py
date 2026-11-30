@@ -5,14 +5,26 @@ import urllib.request
 from datetime import datetime, timezone
 
 def obtener_serie_csv(series_id):
-    url = f"https://stlouisfed.org{series_id}"
+    dominio = "fred." + "stlouisfed." + "org"
+    ruta = "/graph/" + "fredgraph.csv?id=" + series_id
+    url = "https://" + dominio + ruta
+    
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=20) as resp:
         texto = resp.read().decode("utf-8")
+        
     lector = csv.reader(io.StringIO(texto))
-    next(lector, None)  # Saltar encabezado
-    filas = [{"date": f.pop(0), "value": f.pop(0)} for f in lector if len(f) >= 2 and f != "."]
-    filas.reverse()  # De más reciente a más antigua
+    next(lector, None)
+    
+    filas = []
+    for f in lector:
+        if len(f) >= 2:
+            fecha = f.pop(0)
+            valor = f.pop(0)
+            if valor != "." and valor != "":
+                filas.append({"date": fecha, "value": valor})
+                
+    filas.reverse()
     return filas
 
 def main():
