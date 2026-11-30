@@ -12,22 +12,27 @@ def obtener_serie(series_id, limit=15):
     return [obs for obs in data["observations"] if obs["value"] != "."]
 
 def main():
+    # 1. Tasa de la Fed
     fed = obtener_serie("DFEDTARU", limit=2)
     tasa_fed = float(fed[0]["value"])
 
+    # 2. Inflación EE.UU. (IPC mensual vs hace 12 meses)
     cpi = obtener_serie("CPIAUCSL", limit=14)
     cpi_actual = float(cpi[0]["value"])
     cpi_hace_un_ano = float(cpi[12]["value"])
     inflacion_anual = round(((cpi_actual - cpi_hace_un_ano) / cpi_hace_un_ano) * 100, 2)
 
+    # 3. Petróleo WTI
     wti = obtener_serie("DCOILWTICO", limit=2)
     petroleo = round(float(wti[0]["value"]), 2)
 
+    # 4. S&P 500
     sp = obtener_serie("SP500", limit=2)
     sp500 = round(float(sp[0]["value"]), 2)
     sp500_prev = round(float(sp[1]["value"]), 2)
     sp500_var = round(((sp500 - sp500_prev) / sp500_prev) * 100, 2)
 
+    # 5. Soja global
     soja_data = obtener_serie("PSOYBUSDM", limit=2)
     soja = round(float(soja_data[0]["value"]), 2)
 
