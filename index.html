@@ -15,7 +15,7 @@
       margin: 0;
     }
     .widget {
-      max-width: 900px;
+      max-width: 960px;
       width: 100%;
     }
     header {
@@ -37,7 +37,7 @@
     }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
       gap: 1rem;
     }
     .card {
@@ -60,16 +60,16 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-bottom: 0.5rem;
+      margin-bottom: 0.45rem;
     }
     .nombre { font-size: 0.85rem; color: #94a3b8; font-weight: 500; }
     .info-icon {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       color: #64748b;
       border: 1px solid #475569;
       border-radius: 50%;
-      width: 16px;
-      height: 16px;
+      width: 17px;
+      height: 17px;
       display: inline-flex;
       align-items: center;
       justify-content: center;
@@ -78,13 +78,43 @@
       color: #38bdf8;
       border-color: #38bdf8;
     }
-    .valor { font-size: 1.6rem; font-weight: 700; color: #38bdf8; margin-bottom: 0.25rem; }
-    .detalle { font-size: 0.75rem; color: #cbd5e1; margin-bottom: 0.6rem; }
+    .valor { font-size: 1.6rem; font-weight: 700; color: #38bdf8; margin-bottom: 0.2rem; }
+    .detalle { font-size: 0.76rem; color: #cbd5e1; margin-bottom: 0.75rem; }
+
+    /* Barra de rango 12 meses */
+    .rango-box {
+      margin-top: 0.25rem;
+      padding-top: 0.55rem;
+      border-top: 1px solid #334155;
+    }
+    .rango-bar {
+      position: relative;
+      height: 4px;
+      background: #0f172a;
+      border-radius: 2px;
+      margin: 0.35rem 0;
+    }
+    .rango-dot {
+      position: absolute;
+      top: 50%;
+      transform: translate(-50%, -50%);
+      width: 9px;
+      height: 9px;
+      background: #38bdf8;
+      border: 2px solid #1e293b;
+      border-radius: 50%;
+    }
+    .rango-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.68rem;
+      color: #64748b;
+    }
     .bajada {
       font-size: 0.72rem;
       color: #94a3b8;
-      border-top: 1px solid #334155;
-      padding-top: 0.5rem;
+      margin-top: 0.45rem;
+      font-weight: 500;
     }
 
     /* Modal explicativo */
@@ -92,7 +122,7 @@
       display: none;
       position: fixed;
       inset: 0;
-      background: rgba(2, 6, 23, 0.78);
+      background: rgba(2, 6, 23, 0.8);
       backdrop-filter: blur(2px);
       justify-content: center;
       align-items: center;
@@ -106,10 +136,12 @@
       background-color: #1e293b;
       border: 1px solid #475569;
       border-radius: 12px;
-      max-width: 480px;
+      max-width: 520px;
       width: 100%;
       padding: 1.5rem;
-      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.55);
+      max-height: 90vh;
+      overflow-y: auto;
     }
     .modal-top {
       display: flex;
@@ -119,32 +151,46 @@
       border-bottom: 1px solid #334155;
       padding-bottom: 0.75rem;
     }
-    .modal-titulo { font-size: 1.1rem; font-weight: 600; color: #f8fafc; margin: 0; }
+    .modal-titulo { font-size: 1.15rem; font-weight: 600; color: #f8fafc; margin: 0; }
     .modal-valor { font-size: 0.9rem; color: #38bdf8; font-weight: 600; margin-top: 0.2rem; }
     .btn-cerrar {
       background: none;
       border: none;
       color: #94a3b8;
-      font-size: 1.3rem;
+      font-size: 1.4rem;
       cursor: pointer;
       line-height: 1;
       padding: 0 0.25rem;
     }
     .btn-cerrar:hover { color: #f8fafc; }
-    .seccion-modal { margin-bottom: 1rem; }
+    .chart-box {
+      background: #0f172a;
+      border: 1px solid #334155;
+      border-radius: 8px;
+      padding: 0.75rem;
+      margin-bottom: 1rem;
+    }
+    .chart-header {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.72rem;
+      color: #94a3b8;
+      margin-bottom: 0.35rem;
+    }
+    .seccion-modal { margin-bottom: 0.95rem; }
     .seccion-modal:last-child { margin-bottom: 0; }
     .etiqueta {
-      font-size: 0.75rem;
+      font-size: 0.72rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
       font-weight: 700;
-      margin-bottom: 0.3rem;
+      margin-bottom: 0.25rem;
       display: block;
     }
     .etiqueta.que { color: #94a3b8; }
     .etiqueta.sube { color: #34d399; }
     .etiqueta.baja { color: #fb7185; }
-    .texto-modal { font-size: 0.88rem; color: #e2e8f0; line-height: 1.45; margin: 0; }
+    .texto-modal { font-size: 0.86rem; color: #e2e8f0; line-height: 1.45; margin: 0; }
   </style>
 </head>
 <body>
@@ -153,7 +199,7 @@
       <h1>🌍 Pulso Económico Mundial - by Dani Müller</h1>
       <span class="fecha" id="fecha">Cargando...</span>
     </header>
-    <div class="subtitulo-ayuda">Hacé clic en cualquier indicador para ver qué mide y qué consecuencias tiene si sube o baja.</div>
+    <div class="subtitulo-ayuda">La barra muestra la posición actual entre el mínimo y máximo de los últimos 12 meses. Hacé clic en una tarjeta para ver su evolución y qué significa.</div>
     <div class="grid" id="grid"></div>
   </div>
 
@@ -166,6 +212,16 @@
         </div>
         <button class="btn-cerrar" id="btnCerrar" title="Cerrar">&times;</button>
       </div>
+
+      <div class="chart-box" id="chartBox">
+        <div class="chart-header">
+          <span id="chartStart"></span>
+          <span>Evolución últimos 12 meses</span>
+          <span id="chartEnd"></span>
+        </div>
+        <svg id="chartSvg" viewBox="0 0 440 100" width="100%" height="100"></svg>
+      </div>
+
       <div class="seccion-modal">
         <span class="etiqueta que">¿Qué mide?</span>
         <p class="texto-modal" id="modalQueMide"></p>
@@ -185,12 +241,44 @@
     const backdrop = document.getElementById('modalBackdrop');
     const btnCerrar = document.getElementById('btnCerrar');
 
+    function dibujarGrafico(historial) {
+      const svg = document.getElementById('chartSvg');
+      const box = document.getElementById('chartBox');
+      if (!historial || historial.length < 2) {
+        box.style.display = 'none';
+        return;
+      }
+      box.style.display = 'block';
+      document.getElementById('chartStart').textContent = `${historial[0].fecha} (${historial[0].valor})`;
+      const ult = historial[historial.length - 1];
+      document.getElementById('chartEnd').textContent = `${ult.fecha} (${ult.valor})`;
+
+      const vals = historial.map(p => p.valor);
+      const min = Math.min(...vals);
+      const max = Math.max(...vals);
+      const rango = max - min || 1;
+
+      const w = 440, h = 100, padX = 10, padY = 14;
+      const puntos = historial.map((p, idx) => {
+        const x = padX + (idx / (historial.length - 1)) * (w - padX * 2);
+        const y = h - padY - ((p.valor - min) / rango) * (h - padY * 2);
+        return `${x.toFixed(1)},${y.toFixed(1)}`;
+      });
+
+      const lastCoords = puntos[puntos.length - 1].split(',');
+      svg.innerHTML = `
+        <polyline fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" points="${puntos.join(' ')}" />
+        <circle cx="${lastCoords[0]}" cy="${lastCoords[1]}" r="4" fill="#38bdf8" stroke="#0f172a" stroke-width="1.5" />
+      `;
+    }
+
     function abrirModal(item) {
       document.getElementById('modalTitulo').textContent = item.nombre;
       document.getElementById('modalValor').textContent = `${item.valor} — ${item.detalle}`;
       document.getElementById('modalQueMide').textContent = item.que_mide || 'Sin descripción disponible.';
       document.getElementById('modalSiSube').textContent = item.si_sube || '-';
       document.getElementById('modalSiBaja').textContent = item.si_baja || '-';
+      dibujarGrafico(item.historial);
       backdrop.classList.add('activo');
     }
 
@@ -215,6 +303,7 @@
         data.indicadores.forEach(item => {
           const card = document.createElement('div');
           card.className = 'card';
+          const tieneRango = typeof item.pos_pct === 'number';
           card.innerHTML = `
             <div>
               <div class="card-header">
@@ -224,7 +313,18 @@
               <div class="valor">${item.valor}</div>
               <div class="detalle">${item.detalle}</div>
             </div>
-            <div class="bajada">${item.bajada || ''}</div>
+            <div class="rango-box">
+              ${tieneRango ? `
+                <div class="rango-labels">
+                  <span>Mín: ${item.min_label}</span>
+                  <span>Máx: ${item.max_label}</span>
+                </div>
+                <div class="rango-bar">
+                  <div class="rango-dot" style="left: ${item.pos_pct}%"></div>
+                </div>
+              ` : ''}
+              <div class="bajada">${item.bajada || ''}</div>
+            </div>
           `;
           card.addEventListener('click', () => abrirModal(item));
           grid.appendChild(card);
