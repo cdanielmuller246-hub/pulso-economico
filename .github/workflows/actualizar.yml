@@ -2,8 +2,8 @@ name: Actualizar Indicadores Económicos
 
 on:
   schedule:
-    - cron: '0 12 * * *' # Todos los días a las 12:00 UTC (09:00 ART)
-  workflow_dispatch:      # Permite ejecutarlo a mano desde la pestaña Actions
+    - cron: '23 12 * * *' # Todos los días a las 12:23 UTC (09:23 ART)
+  workflow_dispatch:
 
 permissions:
   contents: write

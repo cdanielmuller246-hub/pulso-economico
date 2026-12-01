@@ -15,33 +15,136 @@
       margin: 0;
     }
     .widget {
-      max-width: 700px;
+      max-width: 900px;
       width: 100%;
     }
     header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 1.5rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.5rem;
       border-bottom: 1px solid #1e293b;
       padding-bottom: 0.75rem;
     }
     h1 { font-size: 1.25rem; margin: 0; font-weight: 600; }
     .fecha { font-size: 0.8rem; color: #94a3b8; }
+    .subtitulo-ayuda {
+      font-size: 0.8rem;
+      color: #64748b;
+      margin-bottom: 1.25rem;
+    }
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
       gap: 1rem;
     }
     .card {
       background-color: #1e293b;
       border: 1px solid #334155;
       border-radius: 10px;
-      padding: 1.25rem;
+      padding: 1.2rem;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
     }
-    .nombre { font-size: 0.85rem; color: #94a3b8; margin-bottom: 0.5rem; }
+    .card:hover {
+      transform: translateY(-2px);
+      border-color: #38bdf8;
+      background-color: #243147;
+    }
+    .card-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.5rem;
+    }
+    .nombre { font-size: 0.85rem; color: #94a3b8; font-weight: 500; }
+    .info-icon {
+      font-size: 0.75rem;
+      color: #64748b;
+      border: 1px solid #475569;
+      border-radius: 50%;
+      width: 16px;
+      height: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .card:hover .info-icon {
+      color: #38bdf8;
+      border-color: #38bdf8;
+    }
     .valor { font-size: 1.6rem; font-weight: 700; color: #38bdf8; margin-bottom: 0.25rem; }
-    .detalle { font-size: 0.75rem; color: #cbd5e1; }
+    .detalle { font-size: 0.75rem; color: #cbd5e1; margin-bottom: 0.6rem; }
+    .bajada {
+      font-size: 0.72rem;
+      color: #94a3b8;
+      border-top: 1px solid #334155;
+      padding-top: 0.5rem;
+    }
+
+    /* Modal explicativo */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 23, 0.78);
+      backdrop-filter: blur(2px);
+      justify-content: center;
+      align-items: center;
+      padding: 1rem;
+      z-index: 50;
+    }
+    .modal-backdrop.activo {
+      display: flex;
+    }
+    .modal {
+      background-color: #1e293b;
+      border: 1px solid #475569;
+      border-radius: 12px;
+      max-width: 480px;
+      width: 100%;
+      padding: 1.5rem;
+      box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.5);
+    }
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid #334155;
+      padding-bottom: 0.75rem;
+    }
+    .modal-titulo { font-size: 1.1rem; font-weight: 600; color: #f8fafc; margin: 0; }
+    .modal-valor { font-size: 0.9rem; color: #38bdf8; font-weight: 600; margin-top: 0.2rem; }
+    .btn-cerrar {
+      background: none;
+      border: none;
+      color: #94a3b8;
+      font-size: 1.3rem;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0 0.25rem;
+    }
+    .btn-cerrar:hover { color: #f8fafc; }
+    .seccion-modal { margin-bottom: 1rem; }
+    .seccion-modal:last-child { margin-bottom: 0; }
+    .etiqueta {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      font-weight: 700;
+      margin-bottom: 0.3rem;
+      display: block;
+    }
+    .etiqueta.que { color: #94a3b8; }
+    .etiqueta.sube { color: #34d399; }
+    .etiqueta.baja { color: #fb7185; }
+    .texto-modal { font-size: 0.88rem; color: #e2e8f0; line-height: 1.45; margin: 0; }
   </style>
 </head>
 <body>
@@ -50,23 +153,81 @@
       <h1>🌍 Pulso Económico Mundial - by Dani Müller</h1>
       <span class="fecha" id="fecha">Cargando...</span>
     </header>
+    <div class="subtitulo-ayuda">Hacé clic en cualquier indicador para ver qué mide y qué consecuencias tiene si sube o baja.</div>
     <div class="grid" id="grid"></div>
   </div>
 
+  <div class="modal-backdrop" id="modalBackdrop">
+    <div class="modal" role="dialog" aria-modal="true">
+      <div class="modal-top">
+        <div>
+          <h2 class="modal-titulo" id="modalTitulo"></h2>
+          <div class="modal-valor" id="modalValor"></div>
+        </div>
+        <button class="btn-cerrar" id="btnCerrar" title="Cerrar">&times;</button>
+      </div>
+      <div class="seccion-modal">
+        <span class="etiqueta que">¿Qué mide?</span>
+        <p class="texto-modal" id="modalQueMide"></p>
+      </div>
+      <div class="seccion-modal">
+        <span class="etiqueta sube">▲ Qué pasa si sube</span>
+        <p class="texto-modal" id="modalSiSube"></p>
+      </div>
+      <div class="seccion-modal">
+        <span class="etiqueta baja">▼ Qué pasa si baja</span>
+        <p class="texto-modal" id="modalSiBaja"></p>
+      </div>
+    </div>
+  </div>
+
   <script>
+    const backdrop = document.getElementById('modalBackdrop');
+    const btnCerrar = document.getElementById('btnCerrar');
+
+    function abrirModal(item) {
+      document.getElementById('modalTitulo').textContent = item.nombre;
+      document.getElementById('modalValor').textContent = `${item.valor} — ${item.detalle}`;
+      document.getElementById('modalQueMide').textContent = item.que_mide || 'Sin descripción disponible.';
+      document.getElementById('modalSiSube').textContent = item.si_sube || '-';
+      document.getElementById('modalSiBaja').textContent = item.si_baja || '-';
+      backdrop.classList.add('activo');
+    }
+
+    function cerrarModal() {
+      backdrop.classList.remove('activo');
+    }
+
+    btnCerrar.addEventListener('click', cerrarModal);
+    backdrop.addEventListener('click', (e) => {
+      if (e.target === backdrop) cerrarModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') cerrarModal();
+    });
+
     fetch('datos.json?t=' + new Date().getTime())
       .then(res => res.json())
       .then(data => {
         document.getElementById('fecha').textContent = 'Actualizado: ' + data.actualizado;
         const grid = document.getElementById('grid');
+        grid.innerHTML = '';
         data.indicadores.forEach(item => {
-          grid.innerHTML += `
-            <div class="card">
-              <div class="nombre">${item.nombre}</div>
+          const card = document.createElement('div');
+          card.className = 'card';
+          card.innerHTML = `
+            <div>
+              <div class="card-header">
+                <span class="nombre">${item.nombre}</span>
+                <span class="info-icon">?</span>
+              </div>
               <div class="valor">${item.valor}</div>
               <div class="detalle">${item.detalle}</div>
             </div>
+            <div class="bajada">${item.bajada || ''}</div>
           `;
+          card.addEventListener('click', () => abrirModal(item));
+          grid.appendChild(card);
         });
       })
       .catch(() => {
