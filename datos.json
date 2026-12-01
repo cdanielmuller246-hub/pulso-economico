@@ -1,11 +1,64 @@
 {
-  "actualizado": "2026-12-01 18:53 UTC",
+  "actualizado": "2026-12-01 19:43 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.0%",
       "detalle": "Dato al 2026-12-01",
-      "bajada": "Precio base del dinero",
+      "bajada": "1M: +0.0 pts | 12M: +0.25 pts",
+      "min_label": "3.75%",
+      "max_label": "4.0%",
+      "pos_pct": 100,
+      "historial": [
+        {
+          "fecha": "2026-01",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 3.75
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 4.0
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 4.0
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 4.0
+        },
+        {
+          "fecha": "2026-12",
+          "valor": 4.0
+        }
+      ],
       "que_mide": "Es la tasa de interés de referencia fijada por la Reserva Federal. Marca el piso del costo del crédito en dólares en todo el mundo.",
       "si_sube": "Encarece préstamos, fortalece al dólar y enfría el consumo para frenar la inflación. Suele presionar a la baja a las bolsas y monedas emergentes.",
       "si_baja": "Abarata el crédito, incentiva el gasto y la inversión. Impulsa las acciones y mejora el flujo de capitales hacia países emergentes."
@@ -14,8 +67,61 @@
       "nombre": "Inflación EE.UU. (IPC)",
       "valor": "4.08%",
       "detalle": "Interanual (2026-10-01)",
-      "bajada": "Meta ideal Fed: 2.0%",
-      "que_mide": "Mide cuánto subieron los precios al consumidor en EE.UU. en los últimos 12 meses.",
+      "bajada": "1M: +0.06 pts | 12M: +1.06 pts",
+      "min_label": "2.66%",
+      "max_label": "4.27%",
+      "pos_pct": 88.2,
+      "historial": [
+        {
+          "fecha": "2025-11",
+          "valor": 2.99
+        },
+        {
+          "fecha": "2025-12",
+          "valor": 3.0
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 2.83
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 2.66
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 3.32
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 3.95
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 4.27
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 3.73
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 3.54
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 3.71
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 4.02
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 4.08
+        }
+      ],
+      "que_mide": "Mide cuánto subieron los precios al consumidor en EE.UU. en los últimos 12 meses. La meta ideal de la Fed es 2.0%.",
       "si_sube": "Obliga a la Fed a subir tasas o mantenerlas altas por más tiempo. Reduce el poder de compra del dólar.",
       "si_baja": "Acercándose al 2%, le da margen a la Fed para recortar tasas de interés y estimular la actividad."
     },
@@ -23,8 +129,61 @@
       "nombre": "Tasa Real EE.UU.",
       "valor": "-0.08%",
       "detalle": "Zona neutra (~0%)",
-      "bajada": "Tasa Fed menos Inflación",
-      "que_mide": "Es el rendimiento verdadero del dinero una vez descontada la inflación. Indica si la Fed está pisando el freno o el acelerador.",
+      "bajada": "1M: -0.06 pts | 12M: -1.09 pts",
+      "min_label": "-0.52%",
+      "max_label": "+1.09%",
+      "pos_pct": 27.3,
+      "historial": [
+        {
+          "fecha": "2025-11",
+          "valor": 1.01
+        },
+        {
+          "fecha": "2025-12",
+          "valor": 0.75
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 0.92
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 1.09
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 0.43
+        },
+        {
+          "fecha": "2026-04",
+          "valor": -0.2
+        },
+        {
+          "fecha": "2026-05",
+          "valor": -0.52
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 0.02
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 0.21
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 0.04
+        },
+        {
+          "fecha": "2026-09",
+          "valor": -0.02
+        },
+        {
+          "fecha": "2026-10",
+          "valor": -0.08
+        }
+      ],
+      "que_mide": "Es la Tasa Fed menos la Inflación. Mide el rendimiento verdadero del dinero e indica si la política monetaria frena o acelera la economía.",
       "si_sube": "En terreno positivo (+), ahorrar en dólares gana poder de compra real. Frena el consumo y atrae capitales hacia EE.UU.",
       "si_baja": "En terreno negativo (-), guardar efectivo pierde valor. Incentiva gastar, endeudarse o invertir antes que tener dólares quietos."
     },
@@ -32,25 +191,246 @@
       "nombre": "Bono Tesoro 10 Años",
       "valor": "4.94%",
       "detalle": "Rendimiento (2026-11-27)",
-      "bajada": "Termómetro de largo plazo",
+      "bajada": "1M: +0.0 pts | 12M: +0.92 pts",
+      "min_label": "3.97%",
+      "max_label": "5.29%",
+      "pos_pct": 73.5,
+      "historial": [
+        {
+          "fecha": "2025-12",
+          "valor": 4.18
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 4.26
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 3.97
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 4.3
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 4.4
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 4.45
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 4.44
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 4.75
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 4.75
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 5.29
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 4.94
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 4.94
+        }
+      ],
       "que_mide": "Interés que paga prestarle dinero a EE.UU. a 10 años. Se mueve libremente en el mercado y define el costo de hipotecas y deuda corporativa.",
-      "si_sube": "Encarece el financiamiento a largo plazo en todo el mundo. Compite contra las acciones (sobre todo tecnológicas) y sube el costo de deuda emergente.",
-      "si_baja": "Abarata los créditos largos y mejora el apetito por activos de riesgo. Si cae por debajo de la Tasa Fed, suele anticipar enfriamiento económico."
+      "si_sube": "Encarece el financiamiento a largo plazo en todo el mundo. Compite contra las acciones y sube el costo de deuda emergente.",
+      "si_baja": "Abarata los créditos largos y mejora el apetito por riesgo. Si cae por debajo de la Tasa Fed, suele anticipar enfriamiento económico."
     },
     {
       "nombre": "Desempleo EE.UU.",
       "valor": "4.1%",
-      "detalle": "Dato mensual (2026-10-01)",
-      "bajada": "Vértice de consumo",
-      "que_mide": "Porcentaje de la fuerza laboral sin trabajo. Es el termómetro directo de la capacidad de consumo de las familias.",
+      "detalle": "Mensual (2026-10-01)",
+      "bajada": "1M: -0.1 pts | 12M: -0.3 pts",
+      "min_label": "4.1%",
+      "max_label": "4.5%",
+      "pos_pct": 0,
+      "historial": [
+        {
+          "fecha": "2025-11",
+          "valor": 4.5
+        },
+        {
+          "fecha": "2025-12",
+          "valor": 4.4
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 4.3
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 4.4
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 4.3
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 4.3
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 4.3
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 4.2
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 4.1
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 4.1
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 4.2
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 4.1
+        }
+      ],
+      "que_mide": "Porcentaje de la fuerza laboral sin trabajo. Es el termómetro directo del consumo y la actividad económica.",
       "si_sube": "Señal de que la economía se enfría y cae el consumo. Aumenta la probabilidad de que la Fed baje las tasas de interés.",
       "si_baja": "Indica empleo pleno y consumo fuerte, pero mantiene vivo el riesgo de inflación salarial y frena los recortes de tasas."
+    },
+    {
+      "nombre": "Índice Dólar Global",
+      "valor": "124.0",
+      "detalle": "Índice Fed (2026-11-27)",
+      "bajada": "1M: +1.9% | 12M: +2.4%",
+      "min_label": "117.82",
+      "max_label": "123.99",
+      "pos_pct": 100,
+      "historial": [
+        {
+          "fecha": "2025-12",
+          "valor": 119.75
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 117.9
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 117.82
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 121.03
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 118.67
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 118.88
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 120.92
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 119.7
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 118.57
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 120.97
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 121.67
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 123.99
+        }
+      ],
+      "que_mide": "Índice oficial de la Fed que mide la fuerza del dólar frente a una canasta de monedas globales (Euro, Yen, Yuan, Real, Peso, etc.).",
+      "si_sube": "El dólar se fortalece en el mundo: caen las monedas emergentes y suelen bajar los precios en dólares de materias primas como la soja y el petróleo.",
+      "si_baja": "El dólar se debilita globalmente: alivia la presión cambiaria en países emergentes e impulsa el precio de los commodities."
     },
     {
       "nombre": "S&P 500",
       "valor": "7,345",
       "detalle": "Var. diaria: +0.65%",
-      "bajada": "500 mayores empresas",
+      "bajada": "1M: -3.1% | 12M: +7.2%",
+      "min_label": "6,529",
+      "max_label": "7,686",
+      "pos_pct": 70.5,
+      "historial": [
+        {
+          "fecha": "2025-12",
+          "valor": 6845.5
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 6939.03
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 6878.88
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 6528.52
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 7209.01
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 7580.06
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 7499.36
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 7489.72
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 7686.14
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 7651.54
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 7580.07
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 7344.73
+        }
+      ],
       "que_mide": "Índice que agrupa a las 500 empresas más grandes de EE.UU. Refleja las expectativas de ganancias futuras del sector privado.",
       "si_sube": "Optimismo sobre crecimiento económico, ganancias empresariales o expectativa de dinero más barato.",
       "si_baja": "Temor a recesión, caída de consumo o rechazo del mercado ante tasas de interés demasiado altas."
@@ -59,7 +439,60 @@
       "nombre": "Petróleo WTI",
       "valor": "US$ 82.24",
       "detalle": "Barril (2026-11-24)",
-      "bajada": "Costo energético global",
+      "bajada": "1M: -23.5% | 12M: +40.4%",
+      "min_label": "US$ 57.26",
+      "max_label": "US$ 108.64",
+      "pos_pct": 48.6,
+      "historial": [
+        {
+          "fecha": "2025-12",
+          "valor": 57.26
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 64.5
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 66.96
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 102.86
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 108.64
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 91.16
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 70.56
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 86.16
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 87.03
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 97.18
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 107.56
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 82.24
+        }
+      ],
       "que_mide": "Precio del barril de crudo de referencia en EE.UU. Es el insumo base del transporte, la industria y los fertilizantes.",
       "si_sube": "Alerta inflacionaria: encarece fletes y producción en todo el planeta, complicando a los bancos centrales para bajar tasas.",
       "si_baja": "Alivia los costos de energía y logística, ayudando a que baje la inflación global y mejorando el margen de las empresas."
@@ -68,7 +501,60 @@
       "nombre": "Soja Global",
       "valor": "US$ 458.83",
       "detalle": "Tonelada (2026-10-01)",
-      "bajada": "Ingreso de divisas región",
+      "bajada": "1M: -4.8% | 12M: +23.5%",
+      "min_label": "US$ 371.57",
+      "max_label": "US$ 481.72",
+      "pos_pct": 79.2,
+      "historial": [
+        {
+          "fecha": "2025-11",
+          "valor": 410.17
+        },
+        {
+          "fecha": "2025-12",
+          "valor": 391.55
+        },
+        {
+          "fecha": "2026-01",
+          "valor": 383.24
+        },
+        {
+          "fecha": "2026-02",
+          "valor": 409.48
+        },
+        {
+          "fecha": "2026-03",
+          "valor": 426.6
+        },
+        {
+          "fecha": "2026-04",
+          "valor": 425.29
+        },
+        {
+          "fecha": "2026-05",
+          "valor": 439.15
+        },
+        {
+          "fecha": "2026-06",
+          "valor": 414.54
+        },
+        {
+          "fecha": "2026-07",
+          "valor": 442.45
+        },
+        {
+          "fecha": "2026-08",
+          "valor": 449.04
+        },
+        {
+          "fecha": "2026-09",
+          "valor": 481.72
+        },
+        {
+          "fecha": "2026-10",
+          "valor": 458.83
+        }
+      ],
       "que_mide": "Precio internacional de referencia de la soja (FMI). Principal fuente de dólares comerciales para Sudamérica y Argentina.",
       "si_sube": "Mejora el ingreso de divisas, la recaudación por exportaciones y la acumulación de reservas en países agroexportadores.",
       "si_baja": "Reduce el flujo comercial de dólares en la región y presiona las cuentas externas."
