@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-01 19:43 UTC",
+  "actualizado": "2026-12-03 15:09 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.0%",
-      "detalle": "Dato al 2026-12-01",
+      "detalle": "Dato al 2026-12-03",
       "bajada": "1M: +0.0 pts | 12M: +0.25 pts",
       "min_label": "3.75%",
       "max_label": "4.0%",
@@ -189,17 +189,13 @@
     },
     {
       "nombre": "Bono Tesoro 10 Años",
-      "valor": "4.94%",
-      "detalle": "Rendimiento (2026-11-27)",
-      "bajada": "1M: +0.0 pts | 12M: +0.92 pts",
+      "valor": "5.06%",
+      "detalle": "Rendimiento (2026-12-01)",
+      "bajada": "1M: +0.13 pts | 12M: +0.88 pts",
       "min_label": "3.97%",
       "max_label": "5.29%",
-      "pos_pct": 73.5,
+      "pos_pct": 82.6,
       "historial": [
-        {
-          "fecha": "2025-12",
-          "valor": 4.18
-        },
         {
           "fecha": "2026-01",
           "valor": 4.26
@@ -242,7 +238,11 @@
         },
         {
           "fecha": "2026-11",
-          "valor": 4.94
+          "valor": 4.93
+        },
+        {
+          "fecha": "2026-12",
+          "valor": 5.06
         }
       ],
       "que_mide": "Interés que paga prestarle dinero a EE.UU. a 10 años. Se mueve libremente en el mercado y define el costo de hipotecas y deuda corporativa.",
@@ -375,17 +375,13 @@
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,345",
-      "detalle": "Var. diaria: +0.65%",
-      "bajada": "1M: -3.1% | 12M: +7.2%",
+      "valor": "7,401",
+      "detalle": "Var. diaria: -0.04%",
+      "bajada": "1M: +0.8% | 12M: +8.1%",
       "min_label": "6,529",
       "max_label": "7,686",
-      "pos_pct": 70.5,
+      "pos_pct": 75.4,
       "historial": [
-        {
-          "fecha": "2025-12",
-          "valor": 6845.5
-        },
         {
           "fecha": "2026-01",
           "valor": 6939.03
@@ -429,6 +425,10 @@
         {
           "fecha": "2026-11",
           "valor": 7344.73
+        },
+        {
+          "fecha": "2026-12",
+          "valor": 7401.26
         }
       ],
       "que_mide": "Índice que agrupa a las 500 empresas más grandes de EE.UU. Refleja las expectativas de ganancias futuras del sector privado.",
@@ -437,17 +437,13 @@
     },
     {
       "nombre": "Petróleo WTI",
-      "valor": "US$ 82.24",
-      "detalle": "Barril (2026-11-24)",
-      "bajada": "1M: -23.5% | 12M: +40.4%",
+      "valor": "US$ 86.72",
+      "detalle": "Barril (2026-12-01)",
+      "bajada": "1M: +4.8% | 12M: +51.4%",
       "min_label": "US$ 57.26",
       "max_label": "US$ 108.64",
-      "pos_pct": 48.6,
+      "pos_pct": 57.3,
       "historial": [
-        {
-          "fecha": "2025-12",
-          "valor": 57.26
-        },
         {
           "fecha": "2026-01",
           "valor": 64.5
@@ -490,7 +486,11 @@
         },
         {
           "fecha": "2026-11",
-          "valor": 82.24
+          "valor": 82.77
+        },
+        {
+          "fecha": "2026-12",
+          "valor": 86.72
         }
       ],
       "que_mide": "Precio del barril de crudo de referencia en EE.UU. Es el insumo base del transporte, la industria y los fertilizantes.",
