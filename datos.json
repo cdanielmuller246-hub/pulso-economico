@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-03 15:09 UTC",
+  "actualizado": "2026-12-04 21:00 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.0%",
-      "detalle": "Dato al 2026-12-03",
+      "detalle": "Dato al 2026-12-04",
       "bajada": "1M: +0.0 pts | 12M: +0.25 pts",
       "min_label": "3.75%",
       "max_label": "4.0%",
@@ -189,12 +189,12 @@
     },
     {
       "nombre": "Bono Tesoro 10 Años",
-      "valor": "5.06%",
-      "detalle": "Rendimiento (2026-12-01)",
-      "bajada": "1M: +0.13 pts | 12M: +0.88 pts",
+      "valor": "5.07%",
+      "detalle": "Rendimiento (2026-12-02)",
+      "bajada": "1M: +0.14 pts | 12M: +0.89 pts",
       "min_label": "3.97%",
       "max_label": "5.29%",
-      "pos_pct": 82.6,
+      "pos_pct": 83.3,
       "historial": [
         {
           "fecha": "2026-01",
@@ -242,7 +242,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 5.06
+          "valor": 5.07
         }
       ],
       "que_mide": "Interés que paga prestarle dinero a EE.UU. a 10 años. Se mueve libremente en el mercado y define el costo de hipotecas y deuda corporativa.",
@@ -251,17 +251,13 @@
     },
     {
       "nombre": "Desempleo EE.UU.",
-      "valor": "4.1%",
-      "detalle": "Mensual (2026-10-01)",
-      "bajada": "1M: -0.1 pts | 12M: -0.3 pts",
-      "min_label": "4.1%",
+      "valor": "4.0%",
+      "detalle": "Mensual (2026-11-01)",
+      "bajada": "1M: -0.1 pts | 12M: -0.5 pts",
+      "min_label": "4.0%",
       "max_label": "4.5%",
       "pos_pct": 0,
       "historial": [
-        {
-          "fecha": "2025-11",
-          "valor": 4.5
-        },
         {
           "fecha": "2025-12",
           "valor": 4.4
@@ -305,6 +301,10 @@
         {
           "fecha": "2026-10",
           "valor": 4.1
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 4.0
         }
       ],
       "que_mide": "Porcentaje de la fuerza laboral sin trabajo. Es el termómetro directo del consumo y la actividad económica.",
@@ -375,12 +375,12 @@
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,401",
-      "detalle": "Var. diaria: -0.04%",
-      "bajada": "1M: +0.8% | 12M: +8.1%",
+      "valor": "7,406",
+      "detalle": "Var. diaria: +0.06%",
+      "bajada": "1M: +0.8% | 12M: +8.2%",
       "min_label": "6,529",
       "max_label": "7,686",
-      "pos_pct": 75.4,
+      "pos_pct": 75.8,
       "historial": [
         {
           "fecha": "2026-01",
@@ -428,7 +428,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 7401.26
+          "valor": 7405.98
         }
       ],
       "que_mide": "Índice que agrupa a las 500 empresas más grandes de EE.UU. Refleja las expectativas de ganancias futuras del sector privado.",
