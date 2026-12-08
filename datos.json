@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-06 20:43 UTC",
+  "actualizado": "2026-12-08 02:19 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.0%",
-      "detalle": "Dato al 2026-12-06",
+      "detalle": "Dato al 2026-12-07",
       "bajada": "1M: +0.0 pts | 12M: +0.25 pts",
       "min_label": "3.75%",
       "max_label": "4.0%",
@@ -189,12 +189,12 @@
     },
     {
       "nombre": "Bono Tesoro 10 Años",
-      "valor": "5.08%",
-      "detalle": "Rendimiento (2026-12-03)",
-      "bajada": "1M: +0.15 pts | 12M: +0.9 pts",
+      "valor": "5.01%",
+      "detalle": "Rendimiento (2026-12-04)",
+      "bajada": "1M: +0.08 pts | 12M: +0.83 pts",
       "min_label": "3.97%",
       "max_label": "5.29%",
-      "pos_pct": 84.1,
+      "pos_pct": 78.8,
       "historial": [
         {
           "fecha": "2026-01",
@@ -242,7 +242,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 5.08
+          "valor": 5.01
         }
       ],
       "que_mide": "Interés que paga prestarle dinero a EE.UU. a 10 años. Se mueve libremente en el mercado y define el costo de hipotecas y deuda corporativa.",
@@ -313,17 +313,13 @@
     },
     {
       "nombre": "Índice Dólar Global",
-      "valor": "124.0",
-      "detalle": "Índice Fed (2026-11-27)",
-      "bajada": "1M: +1.9% | 12M: +2.4%",
+      "valor": "124.6",
+      "detalle": "Índice Fed (2026-12-04)",
+      "bajada": "1M: +0.2% | 12M: +4.1%",
       "min_label": "117.82",
-      "max_label": "123.99",
+      "max_label": "124.59",
       "pos_pct": 100,
       "historial": [
-        {
-          "fecha": "2025-12",
-          "valor": 119.75
-        },
         {
           "fecha": "2026-01",
           "valor": 117.9
@@ -366,7 +362,11 @@
         },
         {
           "fecha": "2026-11",
-          "valor": 123.99
+          "valor": 124.33
+        },
+        {
+          "fecha": "2026-12",
+          "valor": 124.59
         }
       ],
       "que_mide": "Índice oficial de la Fed que mide la fuerza del dólar frente a una canasta de monedas globales (Euro, Yen, Yuan, Real, Peso, etc.).",
