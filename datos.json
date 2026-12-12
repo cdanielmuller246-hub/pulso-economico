@@ -1,13 +1,13 @@
 {
-  "actualizado": "2026-12-11 05:59 UTC",
+  "actualizado": "2026-12-12 05:58 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
-      "valor": "4.0%",
-      "detalle": "Dato al 2026-12-09",
-      "bajada": "1M: +0.0 pts | 12M: +0.25 pts",
+      "valor": "4.25%",
+      "detalle": "Dato al 2026-12-11",
+      "bajada": "1M: +0.25 pts | 12M: +0.5 pts",
       "min_label": "3.75%",
-      "max_label": "4.0%",
+      "max_label": "4.25%",
       "pos_pct": 100,
       "historial": [
         {
@@ -56,7 +56,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 4.0
+          "valor": 4.25
         }
       ],
       "que_mide": "Es la tasa de interés de referencia fijada por la Reserva Federal. Marca el piso del costo del crédito en dólares en todo el mundo.",
@@ -127,12 +127,12 @@
     },
     {
       "nombre": "Tasa Real EE.UU.",
-      "valor": "+0.27%",
-      "detalle": "Zona neutra (~0%)",
-      "bajada": "1M: +0.35 pts | 12M: -0.48 pts",
+      "valor": "+0.52%",
+      "detalle": "Frena economía (+)",
+      "bajada": "1M: +0.6 pts | 12M: -0.23 pts",
       "min_label": "-0.52%",
       "max_label": "+1.09%",
-      "pos_pct": 49.1,
+      "pos_pct": 64.6,
       "historial": [
         {
           "fecha": "2025-12",
@@ -180,7 +180,7 @@
         },
         {
           "fecha": "2026-11",
-          "valor": 0.27
+          "valor": 0.52
         }
       ],
       "que_mide": "Es la Tasa Fed menos la Inflación. Mide el rendimiento verdadero del dinero e indica si la política monetaria frena o acelera la economía.",
@@ -189,12 +189,12 @@
     },
     {
       "nombre": "Bono Tesoro 10 Años",
-      "valor": "4.92%",
-      "detalle": "Rendimiento (2026-12-09)",
-      "bajada": "1M: -0.01 pts | 12M: +0.74 pts",
+      "valor": "4.93%",
+      "detalle": "Rendimiento (2026-12-10)",
+      "bajada": "1M: +0.0 pts | 12M: +0.75 pts",
       "min_label": "3.97%",
       "max_label": "5.29%",
-      "pos_pct": 72.0,
+      "pos_pct": 72.7,
       "historial": [
         {
           "fecha": "2026-01",
@@ -242,7 +242,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 4.92
+          "valor": 4.93
         }
       ],
       "que_mide": "Interés que paga prestarle dinero a EE.UU. a 10 años. Se mueve libremente en el mercado y define el costo de hipotecas y deuda corporativa.",
@@ -375,12 +375,12 @@
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,258",
-      "detalle": "Var. diaria: +0.01%",
-      "bajada": "1M: -1.2% | 12M: +6.0%",
+      "valor": "7,066",
+      "detalle": "Var. diaria: +0.28%",
+      "bajada": "1M: -3.8% | 12M: +3.2%",
       "min_label": "6,529",
       "max_label": "7,686",
-      "pos_pct": 63.0,
+      "pos_pct": 46.4,
       "historial": [
         {
           "fecha": "2026-01",
@@ -428,7 +428,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 7258.07
+          "valor": 7066.17
         }
       ],
       "que_mide": "Índice que agrupa a las 500 empresas más grandes de EE.UU. Refleja las expectativas de ganancias futuras del sector privado.",
