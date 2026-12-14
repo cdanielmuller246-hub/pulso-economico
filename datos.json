@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-13 04:41 UTC",
+  "actualizado": "2026-12-14 03:52 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.25%",
-      "detalle": "Dato al 2026-12-12",
+      "detalle": "Dato al 2026-12-13",
       "bajada": "1M: +0.25 pts | 12M: +0.5 pts",
       "min_label": "3.75%",
       "max_label": "4.25%",
