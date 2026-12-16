@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-16 06:01 UTC",
+  "actualizado": "2026-12-16 21:15 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.25%",
-      "detalle": "Dato al 2026-12-15",
+      "detalle": "Dato al 2026-12-16",
       "bajada": "1M: +0.25 pts | 12M: +0.5 pts",
       "min_label": "3.75%",
       "max_label": "4.25%",
@@ -437,12 +437,12 @@
     },
     {
       "nombre": "Petróleo WTI",
-      "valor": "US$ 84.21",
-      "detalle": "Barril (2026-12-08)",
-      "bajada": "1M: +1.7% | 12M: +47.1%",
+      "valor": "US$ 77.73",
+      "detalle": "Barril (2026-12-15)",
+      "bajada": "1M: -6.1% | 12M: +35.7%",
       "min_label": "US$ 57.26",
       "max_label": "US$ 108.64",
-      "pos_pct": 52.5,
+      "pos_pct": 39.8,
       "historial": [
         {
           "fecha": "2026-01",
@@ -490,7 +490,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 84.21
+          "valor": 77.73
         }
       ],
       "que_mide": "Precio del barril de crudo de referencia en EE.UU. Es el insumo base del transporte, la industria y los fertilizantes.",
