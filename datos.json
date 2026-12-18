@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-17 17:58 UTC",
+  "actualizado": "2026-12-18 17:45 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.25%",
-      "detalle": "Dato al 2026-12-17",
+      "detalle": "Dato al 2026-12-18",
       "bajada": "1M: +0.25 pts | 12M: +0.5 pts",
       "min_label": "3.75%",
       "max_label": "4.25%",
@@ -189,12 +189,12 @@
     },
     {
       "nombre": "Bono Tesoro 10 Años",
-      "valor": "4.84%",
-      "detalle": "Rendimiento (2026-12-15)",
-      "bajada": "1M: -0.09 pts | 12M: +0.66 pts",
+      "valor": "4.9%",
+      "detalle": "Rendimiento (2026-12-16)",
+      "bajada": "1M: -0.03 pts | 12M: +0.72 pts",
       "min_label": "3.97%",
       "max_label": "5.29%",
-      "pos_pct": 65.9,
+      "pos_pct": 70.5,
       "historial": [
         {
           "fecha": "2026-01",
@@ -242,7 +242,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 4.84
+          "valor": 4.9
         }
       ],
       "que_mide": "Interés que paga prestarle dinero a EE.UU. a 10 años. Se mueve libremente en el mercado y define el costo de hipotecas y deuda corporativa.",
@@ -375,12 +375,12 @@
     },
     {
       "nombre": "S&P 500",
-      "valor": "6,974",
-      "detalle": "Var. diaria: +1.17%",
-      "bajada": "1M: -5.0% | 12M: +1.9%",
+      "valor": "7,197",
+      "detalle": "Var. diaria: +3.19%",
+      "bajada": "1M: -2.0% | 12M: +5.1%",
       "min_label": "6,529",
       "max_label": "7,686",
-      "pos_pct": 38.5,
+      "pos_pct": 57.7,
       "historial": [
         {
           "fecha": "2026-01",
@@ -428,7 +428,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 6974.08
+          "valor": 7196.6
         }
       ],
       "que_mide": "Índice que agrupa a las 500 empresas más grandes de EE.UU. Refleja las expectativas de ganancias futuras del sector privado.",
@@ -499,17 +499,13 @@
     },
     {
       "nombre": "Soja Global",
-      "valor": "US$ 458.83",
-      "detalle": "Tonelada (2026-10-01)",
-      "bajada": "1M: -4.8% | 12M: +23.5%",
-      "min_label": "US$ 371.57",
+      "valor": "US$ 445.17",
+      "detalle": "Tonelada (2026-11-01)",
+      "bajada": "1M: -3.0% | 12M: +8.5%",
+      "min_label": "US$ 383.24",
       "max_label": "US$ 481.72",
-      "pos_pct": 79.2,
+      "pos_pct": 62.9,
       "historial": [
-        {
-          "fecha": "2025-11",
-          "valor": 410.17
-        },
         {
           "fecha": "2025-12",
           "valor": 391.55
@@ -553,6 +549,10 @@
         {
           "fecha": "2026-10",
           "valor": 458.83
+        },
+        {
+          "fecha": "2026-11",
+          "valor": 445.17
         }
       ],
       "que_mide": "Precio internacional de referencia de la soja (FMI). Principal fuente de dólares comerciales para Sudamérica y Argentina.",
