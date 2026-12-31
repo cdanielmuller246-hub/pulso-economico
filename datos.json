@@ -1,10 +1,10 @@
 {
-  "actualizado": "2026-12-30 23:39 UTC",
+  "actualizado": "2026-12-31 19:59 UTC",
   "indicadores": [
     {
       "nombre": "Tasa Fed (EE.UU.)",
       "valor": "4.25%",
-      "detalle": "Dato al 2026-12-30",
+      "detalle": "Dato al 2026-12-31",
       "bajada": "1M: +0.25 pts | 12M: +0.5 pts",
       "min_label": "3.75%",
       "max_label": "4.25%",
@@ -375,12 +375,12 @@
     },
     {
       "nombre": "S&P 500",
-      "valor": "7,393",
-      "detalle": "Var. diaria: -0.34%",
-      "bajada": "1M: +0.7% | 12M: +8.0%",
+      "valor": "7,331",
+      "detalle": "Var. diaria: -0.84%",
+      "bajada": "1M: -0.2% | 12M: +7.1%",
       "min_label": "6,529",
       "max_label": "7,686",
-      "pos_pct": 74.7,
+      "pos_pct": 69.4,
       "historial": [
         {
           "fecha": "2026-01",
@@ -428,7 +428,7 @@
         },
         {
           "fecha": "2026-12",
-          "valor": 7393.4
+          "valor": 7331.44
         }
       ],
       "que_mide": "Índice que agrupa a las 500 empresas más grandes de EE.UU. Refleja las expectativas de ganancias futuras del sector privado.",
